@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --sohub-black: #0c1016;
+  --sohub-dark-grey: #10141c;
+  --sohub-soft-grey: #1e242c;
+  --sohub-white: #f0f6f8;
+  --sohub-grey: #8a939b;
+  
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--sohub-white);
+  color: var(--sohub-black);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  cursor: none; /* For custom cursor */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: none; /* Hide default pointer */
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: none; /* Hide default pointer */
+  font-family: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--sohub-grey);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sohub-soft-grey);
+}
+
+/* Typography Helpers */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+.tracking-tighter {
+  letter-spacing: -0.05em;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--sohub-black) 0%, var(--sohub-grey) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
